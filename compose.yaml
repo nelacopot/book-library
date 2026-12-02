@@ -17,5 +17,41 @@ services:
     volumes:
       - silo-data:/data
 
+  spark-jupyter:
+    build:
+      context: ./data-pipeline/nal_04
+      dockerfile: Dockerfile
+    container_name: book-library-spark-jupyter
+    restart: unless-stopped
+    depends_on:
+      - silo
+    ports:
+      - "127.0.0.1:8890:8888"
+    environment:
+      JUPYTER_TOKEN: ${JUPYTER_TOKEN:-book-library-spark}
+      S3_ENDPOINT: http://silo:9000
+      AWS_ACCESS_KEY_ID: nelacopot
+      AWS_SECRET_ACCESS_KEY: nelacopot
+      AWS_REGION: us-east-1
+      MONGODB_URI: ${MONGODB_URI}
+      PYTHONPATH: /home/jovyan/work
+      PYSPARK_PYTHON: python
+      PYSPARK_DRIVER_PYTHON: python
+    volumes:
+      - ./data-pipeline/nal_04:/home/jovyan/work/nal_04
+      - ./data-pipeline/mongodb:/home/jovyan/work/mongodb:ro
+      - ./data-pipeline/catalog:/home/jovyan/work/catalog
+      - spark-ivy-cache:/root/.ivy2.5.2
+    working_dir: /home/jovyan/work
+    command:
+      - jupyter
+      - lab
+      - --ip=0.0.0.0
+      - --port=8888
+      - --no-browser
+      - --allow-root
+      - --IdentityProvider.token=${JUPYTER_TOKEN:-book-library-spark}
+
 volumes:
   silo-data:
+  spark-ivy-cache:

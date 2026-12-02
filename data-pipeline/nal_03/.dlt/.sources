@@ -1,0 +1,40 @@
+engine_version: 1
+sources:
+  mongodb:
+    is_dirty: false
+    last_commit_sha: 6818a660fc8f21b49b2faf45adc563384155b876
+    last_commit_timestamp: '2026-11-02T18:27:33+01:00'
+    files:
+      mongodb\arrow.py:
+        commit_sha: 6818a660fc8f21b49b2faf45adc563384155b876
+        git_sha: bdc7eeb8fc9a4f313f8acc1f62aedc16a197304b
+        sha3_256: 3b1708573ebcf309fb99bab83b77cf7e072336433e437aff073f6fd4a149aaf7
+      mongodb\arrow_worker.py:
+        commit_sha: 6818a660fc8f21b49b2faf45adc563384155b876
+        git_sha: e58880f4a5c9e2e7f4eed8ff1522d894c6bb32cb
+        sha3_256: f25fb540218e42a28f874e78b760d63cc67d97880d6c6561c0cf2f3f4cb27f1d
+      mongodb\helpers.py:
+        commit_sha: 6818a660fc8f21b49b2faf45adc563384155b876
+        git_sha: 2af522a234101f4091056869279633eceb71e2a2
+        sha3_256: b92f79f4015ca05059f24b5c1dff37b9ca26dce69aefd6b78efbf2f57093892b
+      mongodb\partition.py:
+        commit_sha: 6818a660fc8f21b49b2faf45adc563384155b876
+        git_sha: 7beed8ba2f1bc0de7e446a3baa800bf85e8e1362
+        sha3_256: 0d96dfb6f08d5c9563ab34c2b9b8c6af32b002efc58e58d75bbf8d547d570ef9
+      mongodb\README.md:
+        commit_sha: 6818a660fc8f21b49b2faf45adc563384155b876
+        git_sha: 01b7b56a93dbefc19c732d1104edac50d6b7bf10
+        sha3_256: 2ebd75b74e2eecfe02e5b9133d1a0329c5b18c3226b1419c95e534f5ce72ddac
+      mongodb\version.py:
+        commit_sha: 6818a660fc8f21b49b2faf45adc563384155b876
+        git_sha: 5becc17c04a9e3ad1c2a15f53252b7bb5a7517e7
+        sha3_256: 11e5a6a2fc231d02acc84ffb1e0b47a8fc62317945cb57789382e7bc38b060d5
+      mongodb\worker_pool.py:
+        commit_sha: 6818a660fc8f21b49b2faf45adc563384155b876
+        git_sha: 5db4d9b497561b491f6e4d3789bfcf16b72305a8
+        sha3_256: c4ff10c6f09ac4511db9fd1eb86a7256661f113c26d477312821c88463702a6d
+      mongodb\__init__.py:
+        commit_sha: 6818a660fc8f21b49b2faf45adc563384155b876
+        git_sha: 339a713559267d45ee1869fa72122e7cb714db1b
+        sha3_256: ea43f9868135ca3a10e8bc7eada542b4e7c9333a3baadd50d8dceaa1441f13dc
+    dlt_version_constraint: '>=1.16.0'
